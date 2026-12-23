@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sopanha Chin | Applied Business Analytics & Digital Banking</title>
-  <meta name="description" content="Portfolio of Sopanha Chin — Master of Applied Business Analytics candidate at Flinders University, Digital Banking & Product Leader, and ACS Tech Ambassador." />
+  <title>Sopanha (Andrew) Chin | Business Analyst & Data Insights</title>
+  <meta name="description" content="Portfolio of Sopanha (Andrew) Chin — Business Analyst & Data Insights, Commercial Banking, Product & BI, Master of Business Analytics candidate at Flinders University." />
   <style>
     /* =========================================
        1. THEME DEFINITIONS (WCAG AA Contrast)
@@ -121,9 +121,7 @@
       font-size: 0.95rem;
       font-weight: 500;
     }
-    nav a {
-      color: var(--text);
-    }
+    nav a { color: var(--text); }
     .controls {
       display: flex;
       flex-wrap: wrap;
@@ -170,7 +168,7 @@
       line-height: 1.25;
       color: var(--text);
     }
-    h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 10px; }
+    h1 { font-size: clamp(2rem, 4vw, 2.9rem); margin-bottom: 10px; }
     h2 { font-size: 1.5rem; margin-bottom: 16px; }
     h3 { font-size: 1.15rem; margin-bottom: 6px; }
 
@@ -184,14 +182,17 @@
       font-size: 0.92rem;
       margin: 0 0 14px;
     }
+    .quote {
+      border-left: 3px solid var(--accent);
+      padding-left: 12px;
+      margin: 12px 0 14px;
+      font-style: italic;
+      color: var(--muted);
+    }
 
     /* BENTO LAYOUT */
-    [data-layout="bento"] main {
-      grid-template-columns: 1.6fr 1fr;
-    }
-    [data-layout="bento"] .span-full {
-      grid-column: 1 / -1;
-    }
+    [data-layout="bento"] main { grid-template-columns: 1.6fr 1fr; }
+    [data-layout="bento"] .span-full { grid-column: 1 / -1; }
     [data-layout="bento"] .projects-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -235,6 +236,11 @@
       gap: 12px;
       background: var(--surface);
     }
+    .project-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
     .project-embed {
       border: 1.5px dashed var(--border);
       padding: 12px;
@@ -247,20 +253,13 @@
       padding: 16px 0;
       border-top: 1px solid var(--border);
     }
-    .timeline-item:first-child {
-      border-top: none;
-      padding-top: 0;
-    }
-    .timeline-item:last-child {
-      padding-bottom: 0;
-    }
+    .timeline-item:first-child { border-top: none; padding-top: 0; }
+    .timeline-item:last-child { padding-bottom: 0; }
     ul.clean-list {
       margin: 8px 0 0;
       padding-left: 20px;
     }
-    ul.clean-list li {
-      margin-bottom: 6px;
-    }
+    ul.clean-list li { margin-bottom: 6px; }
 
     .contact-links {
       display: flex;
@@ -278,17 +277,9 @@
       border-top: 1px solid var(--border);
     }
 
-    /* =========================================
-       6. MOBILE RESPONSIVE
-       ========================================= */
     @media (max-width: 780px) {
-      [data-layout="bento"] main {
-        grid-template-columns: 1fr;
-      }
-      .header-inner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
+      [data-layout="bento"] main { grid-template-columns: 1fr; }
+      .header-inner { flex-direction: column; align-items: flex-start; }
     }
   </style>
 </head>
@@ -302,6 +293,7 @@
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
+        <a href="#volunteering">Volunteering</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="controls" aria-label="Display preferences">
@@ -329,21 +321,22 @@
       <h1 id="profile-name"></h1>
       <p class="subtitle" id="profile-headline"></p>
       <p class="meta" id="profile-location"></p>
+      <blockquote class="quote" id="profile-quote"></blockquote>
       <div id="profile-bio"></div>
     </section>
 
     <section class="card" aria-labelledby="skills-heading">
-      <h2 id="skills-heading">Technical skills</h2>
+      <h2 id="skills-heading">Technical & banking skills</h2>
       <div id="skills-list" class="skills-wrap"></div>
     </section>
 
     <section id="projects" class="card span-full" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Analytics & strategy projects</h2>
+      <h2 id="projects-heading">Achievement projects</h2>
       <div id="projects-list" class="projects-grid"></div>
     </section>
 
     <section id="experience" class="card span-full" aria-labelledby="experience-heading">
-      <h2 id="experience-heading">Experience</h2>
+      <h2 id="experience-heading">Experience (banking, product & QA)</h2>
       <div id="experience-list"></div>
     </section>
 
@@ -352,9 +345,14 @@
       <div id="education-list"></div>
     </section>
 
-    <section class="card" aria-labelledby="leadership-heading">
-      <h2 id="leadership-heading">Certifications & leadership</h2>
-      <ul id="leadership-list" class="clean-list"></ul>
+    <section class="card" aria-labelledby="certifications-heading">
+      <h2 id="certifications-heading">Licenses & certifications</h2>
+      <ul id="certifications-list" class="clean-list"></ul>
+    </section>
+
+    <section id="volunteering" class="card span-full" aria-labelledby="volunteering-heading">
+      <h2 id="volunteering-heading">Volunteering & leadership</h2>
+      <div id="volunteering-list"></div>
     </section>
 
     <section id="contact" class="card span-full" aria-labelledby="contact-heading">
@@ -369,134 +367,148 @@
   <script>
     /* =========================================================================
        EDIT ALL OF YOUR PORTFOLIO CONTENT RIGHT HERE (INSIDE THE DATA OBJECT)
-       Only change the text inside quotation marks " ". Do not remove commas ,
+       Only change text inside quotes " ". Casual/part-time hospitality is excluded.
        ========================================================================= */
     const DATA = {
-      name: "Sopanha Chin",
-      headline: "Master of Applied Business Analytics Candidate | Digital Banking & Product Leader | Power BI & Data Analytics",
-      location: "Adelaide, South Australia",
+      name: "Sopanha (Andrew) Chin",
+      headline: "Business Analyst & Data Insights | Commercial Banking, Product & BI | Master of Business Analytics Candidate (He/Him)",
+      location: "Adelaide, South Australia, Australia • Open to work (On-site)",
+      quote: "Transforming complex data into strategic business decisions.",
       bio: [
-        "I am studying the Master of Applied Business Analytics at Flinders University (City Campus, 2026–2028) supported by a 25% Go Beyond Excellence Scholarship, currently maintaining a 6.66 GPA across my first 13.5 units. I also serve as an ACS Tech Ambassador.",
-        "With nearly five years of commercial and digital banking product experience across Cambodia, I focus on bridging business strategy, payment ecosystems, and data analytics—working toward Business Analyst, Data Analyst, and Head of Data Analytics roles."
+        "Master of Business Analytics candidate at Flinders University (May 2026 – Jul 2028) and Go Beyond Excellence Scholarship recipient, with 500+ LinkedIn connections and prior leadership across commercial banking, digital product management, and QA.",
+        "Focused on Business Analyst, Data Analyst, and BI/Product roles bridging financial governance, payment systems, and executive analytics."
       ],
       skills: [
-        "Power BI (DAX modeling)",
-        "Excel (Power Query, Pivot Tables, 3D Maps)",
-        "SQL",
-        "Python",
-        "R",
-        "Tableau Public",
-        "Orange Data Mining",
-        "Digital Banking & Payments",
-        "Product Management"
+        "Microsoft Power BI (DAX)",
+        "Microsoft Excel",
+        "Business Intelligence (BI)",
+        "Quality Assurance",
+        "Financial Analysis",
+        "Business Strategy",
+        "Statistical Data Analysis",
+        "Firewalls & Network Security",
+        "Cloud Infrastructure & Cybersecurity"
       ],
       projects: [
         {
-          title: "Enterprise Change Management & Digital Adoption Analytics Platform",
-          summary: "End-to-end Power BI project tracking enterprise adoption KPIs, stakeholder readiness, and rollout velocity.",
-          linkLabel: "Power BI dashboard placeholder (add link in DATA)",
+          title: "Digital Adoption Dashboard",
+          period: "Jul 2026 – Jul 2026 • Associated with Flinders University",
+          summary: "Core System Migration Executive Performance View tracking enterprise adoption (93.3% adoption rate, 2.66 user friction index, 378 total support tickets, training impact, and module friction).",
+          linkLabel: "Power BI / dashboard link placeholder (add URL in DATA)",
           url: ""
         },
         {
-          title: "South Australia Commercial Lending & Turnaround Analytics Portal",
-          summary: "Power BI portal analysing lending pipelines, approval bottlenecks, and turnaround efficiency metrics.",
-          linkLabel: "Power BI dashboard placeholder (add link in DATA)",
+          title: "Loan Dashboard (Power BI)",
+          period: "Jun 2026 – Jun 2026 • Associated with Flinders University",
+          summary: "End-to-end Loan Analytics and Performance Dashboard monitoring disbursement trends, regional/branch breakdowns, and portfolio velocity.",
+          linkLabel: "Power BI / dashboard link placeholder (add URL in DATA)",
           url: ""
         },
         {
-          title: "Harvard Business School Balanced Scorecard Strategy Simulation",
-          summary: "Team 21 / PNHA. Executed an Economy Delta (Low Lifetime Cost) strategy achieving 100% BSC Fit and a $115.16 exit share value.",
+          title: "Harvard Business School Balanced Scorecard Simulation",
+          period: "2026 • Team 21 / PNHA",
+          summary: "Economy Delta (Low Lifetime Cost) strategy achieving 100% BSC Fit and a $115.16 exit share value.",
           linkLabel: "Simulation summary",
           url: ""
         },
         {
           title: "Flinders Factory of the Future AMAI Toolkit",
-          summary: "Strategic growth, investment, and sustainability roadmap built using McKinsey’s Three Horizons model.",
+          period: "2026 • Strategic Roadmap",
+          summary: "Growth, investment, and sustainability roadmap structured around McKinsey's Three Horizons model.",
           linkLabel: "Project overview",
           url: ""
         }
       ],
-      /* Note: Excludes casual and part-time hospitality roles per preference */
       experience: [
         {
-          role: "Tech Ambassador",
-          company: "Australian Computer Society (ACS) — Adelaide, SA",
-          period: "2026 – Present",
+          role: "Manager, Digital Transactional Product Management",
+          company: "Maybank (Full-time • 3 yrs 5 mos total at Maybank) — Phnom Penh, Cambodia",
+          period: "Mar 2025 – Jun 2026 (1 yr 4 mos)",
           highlights: [
-            "Present to high school students across South Australia to encourage interest in technology, digital innovation, and business analytics careers."
+            "Strategic Product Lifecycle Management: Defined and executed end-to-end strategies for high-impact payment services (UPI, Visa Direct, SWIFT, NCS) and digital platforms from roadmaps and functional docs to UAT/launch.",
+            "Commercial & Technical Optimization: Drove mobile/internet banking profitability and UX/UI enhancements through P&L analysis and market research.",
+            "Cross-Functional Leadership: Served as primary specialist for Escrow and transaction services across IT, Risk, Compliance, and frontline training."
           ]
         },
         {
-          role: "Assistant Manager, Digital & Transactional Product Management",
-          company: "Heng Feng (Cambodia) Bank Plc.",
-          period: "Until May 2026 (Nearly 5 years in banking)",
+          role: "Senior Executive, Business and Partnership Development",
+          company: "Maybank — Phnom Penh, Cambodia",
+          period: "Feb 2023 – Mar 2025 (2 yrs 2 mos)",
           highlights: [
-            "Delivered Alipay+ integration (launched March 2026), Bakong/KHQR, and Local NCS (National Clearing Service) fund transfers.",
-            "Prepared Trust Regulator-approved Escrow Service documentation and product governance frameworks.",
-            "Led product initiatives across Visa Direct, UPI Money Express, SWIFT, Internet Banking, and Mobile Banking UX/UI."
+            "End-to-End Product Development & Governance: Led lifecycle setup for CASA STP, WORK+ Payroll, and Trade Finance products, drafting product papers, SPIs, and operational FAQs."
           ]
         },
         {
-          role: "Product Development & Partnership Onboarding",
-          company: "Maybank Cambodia",
-          period: "Prior Experience",
+          role: "Quality Assurance Officer",
+          company: "APD Bank (Full-time) — Phnom Penh, Cambodia",
+          period: "Oct 2021 – Mar 2023 (1 yr 6 mos)",
           highlights: [
-            "Managed Business Deposit Products, Loan Products, Payroll Services, Trade Finance, and Invoice Financing products.",
-            "Supported KHQR merchant acquisition, WORK+ Payroll Service on Mobile App, and CASA STP with E-KYC."
+            "Reviewed BRDs, technical briefs, designs, and wireframes; partnered with product owners on acceptance criteria and test plans.",
+            "Executed UAT, static, integration, and system testing across remittance (SWIFT) and fast payment services; triaged and resolved defects with Scrum, Dev, and UX teams."
           ]
         }
       ],
       education: [
         {
-          degree: "Master of Applied Business Analytics",
-          school: "Flinders University — City Campus, Adelaide",
-          period: "2026 – 2028 | 6.66 GPA (first 13.5 units) | 25% Go Beyond Excellence Scholarship"
+          degree: "Master's degree, Business Analytics",
+          school: "Flinders University — Adelaide, SA",
+          period: "May 2026 – Jul 2028 • Go Beyond Excellence Scholarship Award"
         },
         {
-          degree: "Dual Master's in Entrepreneurship & Project Management",
-          school: "Université Lumière Lyon 2 & Royal University of Law and Economics (RULE)",
-          period: "2024 | Ranked 1st out of 42 (17.285/20 overall, 19/20 thesis)"
-        },
-        {
-          degree: "Bachelor of International Economics",
-          school: "Institute of Foreign Languages (IFL), Royal University of Phnom Penh (RUPP)",
-          period: "2022 | 3.09/4.0 GPA"
+          degree: "Master's degree, Social and Solidarity Economy (Dual Master's)",
+          school: "Université Lumière Lyon 2 (with RULE)",
+          period: "Oct 2022 – Sep 2024 • Grade: 17.85/20 • Ranked 1/42 (Major de Promotion)"
         }
       ],
-      leadership: [
-        "Flinders University Career Advantage Micro-credential (2026)",
-        "ACS Blockchain Fundamentals Seminar — Australian Computer Society (2026)",
-        "2026 CS Club x FUCS Hackathon participant — University of Adelaide",
-        "Candidate, Postgraduate Students Officer — Flinders University (2026)"
+      certifications: [
+        "Fortinet Network Security Expert Level 2: Certified Associate (Issued Dec 2026 – Expires Dec 2028)",
+        "Fortinet Network Security Expert Level 1: Certified Associate (Issued Nov 2026 – Expires Nov 2028)",
+        "Additional LinkedIn licenses & certifications (9 total on profile)"
       ],
-      contactNote: "Open to Business Analyst, Data Analyst, and Digital Product opportunities in Adelaide and across Australia.",
+      volunteering: [
+        {
+          role: "Mentee",
+          org: "Flinders New Venture Institute",
+          period: "Jul 2026 – Present (6 mos) • Economic Empowerment",
+          summary: "Idea validation and customer discovery—shifting from assumption to evidence."
+        },
+        {
+          role: "Cambodian Youth Leader Representative",
+          org: "Greenheart International",
+          period: "Jul 2024 – Aug 2024 (2 mos) • Economic Empowerment",
+          summary: "Youth leadership and cross-cultural economic empowerment representation."
+        }
+      ],
+      contactNote: "Phone: 0406 376 946 • Email: chinsopanba087@gmail.com",
       links: [
         { label: "LinkedIn", url: "https://www.linkedin.com/in/sopanha-chin-4b2614352" },
         { label: "GitHub", url: "https://github.com/Panhachin" },
-        { label: "Portfolio (sopanhachin.com)", url: "https://sopanhachin.com" }
+        { label: "Portfolio (sopanhachin.com)", url: "https://sopanhachin.com" },
+        { label: "Email", url: "mailto:chinsopanba087@gmail.com" }
       ],
-      footer: "© 2026 Sopanha Chin • Hosted free on GitHub Pages"
+      footer: "© 2026 Sopanha (Andrew) Chin • Hosted free on GitHub Pages"
     };
 
     /* =========================================================================
-       RENDERING & THEME/LAYOUT SWITCHER (No need to edit below this line)
+       RENDERING & THEME/LAYOUT SWITCHER
        ========================================================================= */
     function renderPortfolio() {
       document.getElementById("profile-name").textContent = DATA.name;
       document.getElementById("profile-headline").textContent = DATA.headline;
       document.getElementById("profile-location").textContent = DATA.location;
+      document.getElementById("profile-quote").textContent = DATA.quote;
 
-      const bioEl = document.getElementById("profile-bio");
-      bioEl.innerHTML = DATA.bio.map(p => `<p>${p}</p>`).join("");
+      document.getElementById("profile-bio").innerHTML =
+        DATA.bio.map(p => `<p>${p}</p>`).join("");
 
-      const skillsEl = document.getElementById("skills-list");
-      skillsEl.innerHTML = DATA.skills.map(s => `<span class="tag">${s}</span>`).join("");
+      document.getElementById("skills-list").innerHTML =
+        DATA.skills.map(s => `<span class="tag">${s}</span>`).join("");
 
-      const projectsEl = document.getElementById("projects-list");
-      projectsEl.innerHTML = DATA.projects.map(p => `
+      document.getElementById("projects-list").innerHTML = DATA.projects.map(p => `
         <article class="project-card">
           <div>
             <h3>${p.title}</h3>
+            <p class="project-meta">${p.period}</p>
             <p>${p.summary}</p>
           </div>
           <div class="project-embed">
@@ -507,8 +519,7 @@
         </article>
       `).join("");
 
-      const expEl = document.getElementById("experience-list");
-      expEl.innerHTML = DATA.experience.map(e => `
+      document.getElementById("experience-list").innerHTML = DATA.experience.map(e => `
         <div class="timeline-item">
           <h3>${e.role}</h3>
           <p class="meta"><strong>${e.company}</strong> • ${e.period}</p>
@@ -518,8 +529,7 @@
         </div>
       `).join("");
 
-      const eduEl = document.getElementById("education-list");
-      eduEl.innerHTML = DATA.education.map(ed => `
+      document.getElementById("education-list").innerHTML = DATA.education.map(ed => `
         <div class="timeline-item">
           <h3>${ed.degree}</h3>
           <p class="meta"><strong>${ed.school}</strong></p>
@@ -527,19 +537,25 @@
         </div>
       `).join("");
 
-      const leadEl = document.getElementById("leadership-list");
-      leadEl.innerHTML = DATA.leadership.map(l => `<li>${l}</li>`).join("");
+      document.getElementById("certifications-list").innerHTML =
+        DATA.certifications.map(c => `<li>${c}</li>`).join("");
+
+      document.getElementById("volunteering-list").innerHTML = DATA.volunteering.map(v => `
+        <div class="timeline-item">
+          <h3>${v.role}</h3>
+          <p class="meta"><strong>${v.org}</strong> • ${v.period}</p>
+          <p style="margin:0;">${v.summary}</p>
+        </div>
+      `).join("");
 
       document.getElementById("contact-note").textContent = DATA.contactNote;
-      const linksEl = document.getElementById("contact-links");
-      linksEl.innerHTML = DATA.links.map(l =>
-        `<a href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label}</a>`
+      document.getElementById("contact-links").innerHTML = DATA.links.map(l =>
+        `<a href="${l.url}" ${l.url.startsWith("http") ? 'target="_blank" rel="noopener noreferrer"' : ""}>${l.label}</a>`
       ).join("");
 
       document.getElementById("footer-text").textContent = DATA.footer;
     }
 
-    // Theme & Layout persistence via localStorage
     const html = document.documentElement;
     const themeSelect = document.getElementById("theme-select");
     const layoutSelect = document.getElementById("layout-select");
