@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sopanha (Andrew) Chin</title>
+<meta name="description" content="Master of Business Analytics student at Flinders University, with experience in banking, digital products and BI.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fcfcfb;--text:#2c2c2c;--muted:#666;--accent:#9b1b30;--rule:#e6e4e0;--ph:#f0efec;color-scheme:light}
+:root[data-theme="dark"]{--bg:#171716;--text:#e6e4df;--muted:#aaa7a1;--accent:#f0919f;--rule:#32312f;--ph:#232321;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,sans-serif}
+main,footer{max-width:800px;margin:0 auto;padding:0 24px}
+main{padding-top:64px}
+h1,h2,.lead{font-family:"Source Serif 4",Georgia,serif}
+a{color:var(--accent);text-decoration:none;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero{display:grid;grid-template-columns:170px 1fr;gap:32px;align-items:start}
+.photo{width:170px;aspect-ratio:4/5;object-fit:cover;display:block}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:var(--ph);color:var(--muted);font-size:.78rem;border:1px dashed var(--muted)}
+.name{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+h1{margin:0 0 8px;font-size:2.1rem;line-height:1.15;font-weight:600}
+#theme{background:none;border:0;padding:8px;color:var(--muted);cursor:pointer}
+.hero p{margin:0 0 6px}
+.sub{color:var(--muted)}
+.sub span{color:var(--accent)}
+.email{overflow-wrap:anywhere}
+.slash>*+*::before{content:"/";color:var(--muted);margin:0 8px;display:inline-block}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:18px;font-size:.92rem}
+nav a{color:var(--text)}
+.lead{font-size:1.45rem;line-height:1.5;margin:48px 0 20px}
+h2{font-size:1.6rem;font-weight:600;margin:0 0 24px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+section{margin-top:56px;scroll-margin-top:24px}
+.project{display:grid;grid-template-columns:220px 1fr;gap:28px;margin-bottom:36px}
+.thumb{width:220px;aspect-ratio:16/10;object-fit:cover;display:flex}
+h3{margin:0 0 2px;font-size:1rem;font-weight:600;line-height:1.45}
+.project p,.row p{margin:0 0 4px}
+.meta{color:var(--muted);font-size:.9rem}
+.off{color:var(--muted)}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 24px;margin-bottom:22px}
+.date{color:var(--muted);font-size:.9rem;font-style:italic;text-align:right;white-space:nowrap}
+footer{margin-top:64px;padding-bottom:40px;color:var(--muted);font-size:.85rem}
+@media (max-width:600px){
+  main{padding-top:32px}
+  .hero,.project,.row{grid-template-columns:1fr}
+  .hero{gap:20px}
+  .thumb{width:100%}
+  .project{gap:12px}
+  h1{font-size:1.8rem}
+  .lead{font-size:1.35rem;margin-top:36px}
+  .date{text-align:left;grid-row:2;white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<footer id="foot"></footer>
+<noscript><p style="padding:24px">Please enable JavaScript to view this portfolio, or visit <a href="https://github.com/Panhachin">github.com/Panhachin</a>.</p></noscript>
+
+<script>
+/* ===== EDIT YOUR CONTENT HERE =====
+   **text** makes bold.  [label](https://url) makes a link.
+   An empty url "" shows the label in grey until you add one. */
+const DATA = {
+  name: "Sopanha (Andrew) Chin",
+  myName: "Sopanha Chin",               // bolded in project author lines
+  photo: "profile.jpg",
+  subtitle: ["Master of Business Analytics, ", "Flinders University", " | Commercial Banking & BI"], // middle part is burgundy
+  email: "chinsopanba087@gmail.com",    // check the spelling
+  location: "Adelaide, South Australia",
+  links: [
+    { label: "CV", url: "cv.pdf" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/sopanha-chin-4b2614352" },
+    { label: "GitHub", url: "https://github.com/Panhachin" }
+  ],
+  lead: "Transforming complex data into **strategic business decisions** across banking, digital products, and analytics.",
+  bio: [
+    "I am studying a Master of Business Analytics at [Flinders University](https://www.flinders.edu.au) in Adelaide, supported by the Go Beyond Excellence Scholarship. Before this, I worked in banking in Cambodia, including leading digital transactional product management at Maybank.",
+    "My background spans product strategy, partnership development and quality assurance. I am also a mentee at the [Flinders New Venture Institute](#volunteering) and have represented Cambodian youth leaders with Greenheart International."
+  ],
+  projects: [
+    { title: "Digital Adoption Dashboard", role: "Sopanha Chin · Executive performance dashboard", date: "Flinders University • Jul 2026", image: "project-1.jpg",
+      text: "An executive view of enterprise adoption after a core system migration, showing a 93.3% adoption rate, a 2.66 user friction index and 378 support tickets. It also tracks training impact and friction by module.",
+      links: [{ label: "Dashboard", url: "" }, { label: "Overview", url: "" }] },
+    { title: "Loan Dashboard (Power BI)", role: "Sopanha Chin · Power BI", date: "Flinders University • Jun 2026", image: "project-2.jpg",
+      text: "An end-to-end loan analytics and performance dashboard. It monitors disbursement trends, regional and branch breakdowns, and portfolio velocity.",
+      links: [{ label: "Dashboard", url: "" }, { label: "Overview", url: "" }] },
+    { title: "Harvard Business School Balanced Scorecard Simulation", role: "Sopanha Chin · Team 21 / PNHA", date: "Team simulation • 2026", image: "project-3.jpg",
+      text: "Our team ran an Economy Delta (Low Lifetime Cost) strategy. It achieved 100% Balanced Scorecard fit and a $115.16 exit share value.",
+      links: [{ label: "Overview", url: "" }] },
+    { title: "Flinders Factory of the Future AMAI Toolkit", role: "Sopanha Chin · Strategic roadmap", date: "Strategic Roadmap • 2026", image: "project-4.jpg",
+      text: "A roadmap covering growth, investment and sustainability. It is structured around McKinsey’s Three Horizons model.",
+      links: [{ label: "Overview", url: "" }] }
+  ],
+  experience: [
+    { title: "Manager, Digital Transactional Product Management", org: "Maybank", date: "Mar 2025 – Jun 2026",
+      text: "End-to-end lifecycle strategies for UPI, Visa Direct, SWIFT, NCS, Escrow, and mobile and internet banking UX/UI." },
+    { title: "Senior Executive, Business and Partnership Development", org: "Maybank", date: "Feb 2023 – Mar 2025",
+      text: "Product development and governance for CASA STP, WORK+ Payroll and Trade Finance." },
+    { title: "Quality Assurance Officer", org: "APD Bank", date: "Oct 2021 – Mar 2023",
+      text: "BRDs, acceptance criteria, UAT, integration and system testing across SWIFT remittance and fast payments." }
+  ],
+  education: [
+    { title: "Master of Business Analytics", org: "Flinders University", date: "May 2026 – Jul 2028", text: "Go Beyond Excellence Scholarship" },
+    { title: "Master’s in Social and Solidarity Economy (Dual Master’s)", org: "Université Lumière Lyon 2", date: "Oct 2022 – Sep 2024", text: "17.85/20, ranked 1/42 (*Major de Promotion*)" }
+  ],
+  certifications: [
+    { title: "Fortinet Network Security Expert Level 2: Certified Associate", org: "Fortinet", date: "Dec 2026 – Dec 2028" },
+    { title: "Fortinet Network Security Expert Level 1: Certified Associate", org: "Fortinet", date: "Nov 2026 – Nov 2028" }
+  ],
+  volunteering: [
+    { title: "Mentee", org: "Flinders New Venture Institute", date: "Jul 2026 – Present" },
+    { title: "Cambodian Youth Leader Representative", org: "Greenheart International", date: "Jul 2024 – Aug 2024" }
+  ]
+};
+/* ===== END OF EDITABLE CONTENT ===== */
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const md = s => esc(s)
+  .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+  .replace(/\*(.+?)\*/g, "<em>$1</em>")
+  .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2">$1</a>');
+const links = a => `<p class="slash">${a.map(l => l.url
+  ? `<a href="${esc(l.url)}">${esc(l.label)}</a>`
+  : `<span class="off" title="Link coming soon">${esc(l.label)}</span>`).join("")}</p>`;
+const img = (src, cls, alt) => `<img class="${cls}" src="${esc(src)}" alt="${esc(alt)}">`;
+const rows = (id, heading, list) => `<section id="${id}"><h2>${heading}</h2>${list.map(x => `
+  <article class="row"><div><h3>${esc(x.title)}</h3><p>${esc(x.org)}</p>${x.text ? `<p class="meta">${md(x.text)}</p>` : ""}</div>
+  <p class="date">${esc(x.date)}</p></article>`).join("")}</section>`;
+
+const d = DATA;
+document.getElementById("app").innerHTML = `
+<header class="hero">
+  ${img(d.photo, "photo", "Portrait of " + d.name)}
+  <div>
+    <div class="name"><h1>${esc(d.name)}</h1><button id="theme" type="button"></button></div>
+    <p class="sub">${esc(d.subtitle[0])}<span>${esc(d.subtitle[1])}</span>${esc(d.subtitle[2])}</p>
+    <p class="meta">${esc(d.location)}</p>
+    <p class="email"><a href="mailto:${esc(d.email)}">${esc(d.email)}</a></p>
+    ${links(d.links)}
+    <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certifications">Certifications</a></nav>
+  </div>
+</header>
+<p class="lead">${md(d.lead)}</p>
+${d.bio.map(p => `<p>${md(p)}</p>`).join("")}
+<section id="projects"><h2>Selected projects</h2>${d.projects.map(p => `
+  <article class="project">
+    ${img(p.image, "thumb", "Preview of " + p.title)}
+    <div>
+      <h3>${esc(p.title)}</h3>
+      <p class="meta">${esc(p.role).replace(esc(d.myName), `<strong>${esc(d.myName)}</strong>`)}</p>
+      <p class="meta"><em>${esc(p.date)}</em></p>
+      <p>${md(p.text)}</p>
+      ${links(p.links)}
+    </div>
+  </article>`).join("")}</section>
+${rows("experience", "Experience", d.experience)}
+${rows("education", "Education", d.education)}
+${rows("certifications", "Certifications", d.certifications)}
+${rows("volunteering", "Volunteering and leadership", d.volunteering)}`;
+document.getElementById("foot").textContent = `© ${new Date().getFullYear()} ${d.name}`;
+
+// Missing images become labelled placeholders
+document.querySelectorAll("img").forEach(el => {
+  el.onerror = () => {
+    const box = document.createElement("div");
+    box.className = el.className + " ph";
+    box.textContent = "Upload " + el.getAttribute("src");
+    el.replaceWith(box);
+  };
+});
+
+// Light / dark mode: follows the device until the visitor chooses
+const root = document.documentElement, btn = document.getElementById("theme");
+const icon = p => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">${p}</svg>`;
+function setTheme(t){
+  root.dataset.theme = t;
+  btn.innerHTML = icon(t === "dark"
+    ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>'
+    : '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>');
+  btn.setAttribute("aria-label", t === "dark" ? "Switch to light mode" : "Switch to dark mode");
+}
+let saved;
+try { saved = localStorage.getItem("theme"); } catch (e) {}
+setTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+btn.onclick = () => {
+  const t = root.dataset.theme === "dark" ? "light" : "dark";
+  setTheme(t);
+  try { localStorage.setItem("theme", t); } catch (e) {}
+};
+// Content is rendered by script, so jump to any #section after it exists
+if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+</script>
+</body>
+</html>
