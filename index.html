@@ -137,7 +137,7 @@ document.getElementById("app").innerHTML = `
 <header class="hero">
   ${img(d.photo, "photo", "Portrait of " + d.name)}
   <div>
-    <div class="name"><h1>${esc(d.name)}</h1><button id="theme" type="button"></button></div>
+        <div class="name"><h1>${esc(d.name).replace("(Andrew)", `(Andrew)<span class="note"><button type="button" aria-label="About the name Andrew" aria-describedby="tip">i</button><span id="tip" role="tooltip">${md(d.nameNote)}</span></span>`)}</h1><button id="theme" type="button"></button></div>
     <p class="sub">${esc(d.subtitle[0])}<span>${esc(d.subtitle[1])}</span>${esc(d.subtitle[2])}</p>
     <p class="meta">${esc(d.location)}</p>
     <p class="email"><a href="mailto:${esc(d.email)}">${esc(d.email)}</a></p>
