@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-layout="classic">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sopanha Chin | Business Analytics and Digital Banking</title>
+<meta name="description" content="Portfolio of Sopanha Chin, digital banking and product leader studying Applied Business Analytics in Adelaide.">
+<style>
+:root{--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#475569;--line:#cbd5e1;--accent:#1d4ed8;--on:#fff;--r:8px;--bw:1px;--head:system-ui,-apple-system,"Segoe UI",sans-serif}
+[data-theme=dark]{--bg:#0f1115;--card:#181b21;--text:#e8eaed;--muted:#a8b0bc;--line:#343a46;--accent:#5eead4;--on:#06201c;color-scheme:dark}
+[data-theme=mono]{--bg:#fff;--card:#fff;--text:#000;--muted:#333;--line:#000;--accent:#000;--on:#fff;--r:0;--bw:2px;--head:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:8rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:9;background:var(--card);padding:8px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:var(--bw) solid var(--line)}
+.bar,main,footer{max-width:54rem;margin:auto;padding:.75rem 1.25rem}
+[data-layout=bento] :is(.bar,main,footer){max-width:72rem}
+.bar{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between}
+nav{display:flex;flex-wrap:wrap;gap:1rem}
+.controls{display:flex;gap:.75rem;font-size:.85rem}
+select{font:inherit;color:var(--text);background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--r);padding:.3rem}
+h1,h2,h3{font-family:var(--head);line-height:1.2;margin:0 0 .5rem}
+h1{font-size:clamp(2.4rem,8vw,4.2rem);letter-spacing:-.02em}
+h2{font-size:1.6rem}h3{font-size:1.1rem}
+p{margin:0 0 .75rem}
+section{padding:2.5rem 0;border-bottom:var(--bw) solid var(--line)}
+.muted{color:var(--muted)}
+.photo{width:120px;height:120px;object-fit:cover;border-radius:var(--r);margin-bottom:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:.5rem 0;list-style:none}
+.tags li{border:var(--bw) solid var(--line);border-radius:var(--r);padding:.2rem .7rem;font-size:.9rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.item{background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--r);padding:1.25rem}
+.timeline>article{border-left:3px solid var(--accent);padding:0 0 1.25rem 1.25rem}
+iframe{width:100%;aspect-ratio:16/10;border:var(--bw) solid var(--line)}
+.empty{border:2px dashed var(--line);padding:1.25rem;text-align:center;color:var(--muted);font-size:.9rem}
+
+/* Bento layout: each section becomes a card on a 6-column grid */
+@media(min-width:800px){
+ [data-layout=bento] main{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+ [data-layout=bento] section{grid-column:span 6}
+ [data-layout=bento] #about{grid-column:span 4}
+ [data-layout=bento] #skills{grid-column:span 2}
+ [data-layout=bento] #education,[data-layout=bento] #credentials{grid-column:span 3}
+}
+[data-layout=bento] section{background:var(--card);border:var(--bw) solid var(--line);border-radius:calc(var(--r)*2);padding:1.5rem}
+[data-layout=bento] main{padding-top:1rem}
+[data-layout=bento] section+section{margin-top:1rem}
+@media(min-width:800px){[data-layout=bento] section+section{margin-top:0}}
+[data-layout=bento] #education .grid,[data-layout=bento] #credentials .grid{grid-template-columns:1fr}
+footer{color:var(--muted);padding-block:2rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="bar">
+ <nav aria-label="Main">
+  <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+ </nav>
+ <div class="controls">
+  <label>Theme <select id="theme" aria-label="Visual theme"><option value="light">Minimalist light</option><option value="dark">Modern dark</option><option value="mono">Tailored monochrome</option></select></label>
+  <label>Layout <select id="layout" aria-label="Page layout"><option value="classic">Classic executive</option><option value="bento">Bento grid</option></select></label>
+ </div>
+</div></header>
+<main id="main" tabindex="-1"></main>
+<footer id="footer"></footer>
+
+<script>
+/* =====================================================
+   EDIT YOUR CONTENT HERE. You don't need to touch anything else.
+   Keep the quotes and the commas between items.
+   ===================================================== */
+const DATA = {
+  name: "Sopanha Chin",
+  location: "Adelaide, South Australia",
+  headline: "Master of Applied Business Analytics Candidate | Digital Banking & Product Leader | Power BI & Data Analytics",
+  photo: "",   // e.g. "photo.jpg" (upload the file next to index.html)
+  focus: "I’m studying the Master of Applied Business Analytics at Flinders University (City Campus, 2026–2028) with a 25% Go Beyond Excellence Scholarship and a 6.66 GPA, and I serve as an ACS Tech Ambassador.",
+  goal: "I’m working towards Business Analyst, Data Analyst or Head of Data Analytics roles.",
+
+  // Leave "" until you have the real address
+  links: { email: "", linkedin: "", github: "", website: "https://sopanhachin.com" },
+
+  skills: ["Power BI (DAX modelling)", "Excel (Power Query, Pivot Tables, 3D Maps)", "SQL", "Python", "R", "Tableau Public", "Orange Data Mining"],
+
+  // embed: a Power BI "Publish to web" URL.  link: a report, repo or write-up.
+  projects: [
+    { title: "Enterprise Change Management & Digital Adoption Analytics Platform",
+      text: "End-to-end Power BI project tracking enterprise adoption KPIs.", embed: "", link: "" },
+    { title: "South Australia Commercial Lending & Turnaround Analytics Portal",
+      text: "Power BI portal analysing lending pipelines and turnaround efficiency.", embed: "", link: "" },
+    { title: "Harvard Business School Balanced Scorecard Strategy Simulation",
+      text: "Team 21 / PNHA. Our Economy Delta strategy achieved 100% BSC Fit and a $115.16 exit share value.", embed: "", link: "" },
+    { title: "Flinders Factory of the Future AMAI Toolkit",
+      text: "Strategic growth, investment and sustainability roadmap using McKinsey’s Three Horizons model.", embed: "", link: "" }
+  ],
+
+  experience: [
+    { role: "Tech Ambassador", org: "Australian Computer Society (ACS), Adelaide", dates: "2026–Present",
+      points: ["Presenting to high school students on technology and business analytics careers."] },
+    { role: "Assistant Manager, Digital & Transactional Product Management", org: "Heng Feng (Cambodia) Bank Plc.", dates: "Until May 2026",
+      points: ["Nearly 5 years of banking experience.",
+        "Led the Alipay+ integration, launched March 2026.",
+        "Led Bakong/KHQR and Local NCS fund transfers, a Trust Regulator-approved Escrow Service, Visa Direct, UPI Money Express, SWIFT, and Internet and Mobile Banking UX/UI."] },
+    { role: "Product Development & Partnership Onboarding", org: "Maybank Cambodia", dates: "",
+      points: ["Managed Business Deposit Products, Loan Products, Payroll Services, Trade Finance and Invoice Financing.",
+        "Worked on KHQR merchant acquisition, WORK+ Payroll Service on the mobile app, and CASA straight-through processing with E-KYC."] }
+  ],
+
+  education: [
+    { title: "Master of Applied Business Analytics", org: "Flinders University, Adelaide", dates: "2026–2028", result: "6.66 GPA (first 13.5 units)" },
+    { title: "Dual Master’s in Entrepreneurship & Project Management", org: "Université Lumière Lyon 2 & Royal University of Law and Economics", dates: "2024", result: "Ranked 1st of 42 (17.285/20 overall, 19/20 thesis)" },
+    { title: "Bachelor of International Economics", org: "Royal University of Phnom Penh, IFL", dates: "2022", result: "3.09/4.0 GPA" }
+  ],
+
+  credentials: ["Flinders University Career Advantage Micro-credential (2026)", "ACS Blockchain Fundamentals Seminar (2026)", "2026 CS Club x FUCS Hackathon participant"]
+};
+
+/* ============ Layout code: no edits needed below ============ */
+const $ = id => document.getElementById(id);
+const each = (list, fn) => list.map(fn).join("");
+const tags = list => `<ul class="tags">${each(list, t => `<li>${t}</li>`)}</ul>`;
+const section = (id, title, body) => `<section id="${id}" aria-labelledby="${id}-h"><h2 id="${id}-h">${title}</h2>${body}</section>`;
+const L = DATA.links;
+const contacts = [["Email", L.email && "mailto:" + L.email], ["LinkedIn", L.linkedin], ["GitHub", L.github], ["Website", L.website]];
+
+$("main").innerHTML = `
+<section id="about">
+ ${DATA.photo ? `<img class="photo" src="${DATA.photo}" alt="Portrait of ${DATA.name}">` : ""}
+ <h1>${DATA.name}</h1>
+ <p><strong>${DATA.headline}</strong></p>
+ <p class="muted">${DATA.location}</p>
+ <p>${DATA.focus}</p><p>${DATA.goal}</p>
+</section>`
++ section("skills", "Technical skills", tags(DATA.skills))
++ section("projects", "Analytics projects", `<div class="grid">${each(DATA.projects, p => `
+ <article class="item"><h3>${p.title}</h3><p>${p.text}</p>
+ ${p.embed ? `<iframe src="${p.embed}" title="${p.title} dashboard" loading="lazy" allowfullscreen></iframe>` : `<div class="empty">Live dashboard coming soon</div>`}
+ ${p.link ? `<p><a href="${p.link}">View ${p.title}</a></p>` : ""}</article>`)}</div>`)
++ section("experience", "Experience", `<div class="timeline">${each(DATA.experience, e => `
+ <article><h3>${e.role}</h3><p class="muted">${e.org}${e.dates ? ", " + e.dates : ""}</p><ul>${each(e.points, x => `<li>${x}</li>`)}</ul></article>`)}</div>`)
++ section("education", "Education", `<div class="grid">${each(DATA.education, e => `
+ <article><h3>${e.title}</h3><p class="muted">${e.org}, ${e.dates}</p><p>${e.result}</p></article>`)}</div>`)
++ section("credentials", "Certifications and leadership", `<ul>${each(DATA.credentials, c => `<li>${c}</li>`)}</ul>`)
++ section("contact", "Contact", tags(contacts.map(([n, u]) => u ? `<a href="${u}">${n}</a>` : `${n}: coming soon`)));
+
+$("footer").textContent = `© ${new Date().getFullYear()} ${DATA.name}`;
+
+/* Theme and layout switcher, remembered in this browser */
+for (const key of ["theme", "layout"]) {
+  const box = $(key);
+  let saved;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if ([...box.options].some(o => o.value === saved)) box.value = saved;
+  const apply = () => document.documentElement.dataset[key] = box.value;
+  apply();
+  box.addEventListener("change", () => { apply(); try { localStorage.setItem(key, box.value); } catch (e) {} });
+}
+</script>
+</body>
+</html>
