@@ -1,164 +1,568 @@
-<!doctype html>
-<html lang="en" data-theme="light" data-layout="classic">
+<!DOCTYPE html>
+<html lang="en" data-theme="monochrome" data-layout="bento">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sopanha Chin | Business Analytics and Digital Banking</title>
-<meta name="description" content="Portfolio of Sopanha Chin, digital banking and product leader studying Applied Business Analytics in Adelaide.">
-<style>
-:root{--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#475569;--line:#cbd5e1;--accent:#1d4ed8;--on:#fff;--r:8px;--bw:1px;--head:system-ui,-apple-system,"Segoe UI",sans-serif}
-[data-theme=dark]{--bg:#0f1115;--card:#181b21;--text:#e8eaed;--muted:#a8b0bc;--line:#343a46;--accent:#5eead4;--on:#06201c;color-scheme:dark}
-[data-theme=mono]{--bg:#fff;--card:#fff;--text:#000;--muted:#333;--line:#000;--accent:#000;--on:#fff;--r:0;--bw:2px;--head:Georgia,"Times New Roman",serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:8rem}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:var(--accent);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:9;background:var(--card);padding:8px}
-header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:var(--bw) solid var(--line)}
-.bar,main,footer{max-width:54rem;margin:auto;padding:.75rem 1.25rem}
-[data-layout=bento] :is(.bar,main,footer){max-width:72rem}
-.bar{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between}
-nav{display:flex;flex-wrap:wrap;gap:1rem}
-.controls{display:flex;gap:.75rem;font-size:.85rem}
-select{font:inherit;color:var(--text);background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--r);padding:.3rem}
-h1,h2,h3{font-family:var(--head);line-height:1.2;margin:0 0 .5rem}
-h1{font-size:clamp(2.4rem,8vw,4.2rem);letter-spacing:-.02em}
-h2{font-size:1.6rem}h3{font-size:1.1rem}
-p{margin:0 0 .75rem}
-section{padding:2.5rem 0;border-bottom:var(--bw) solid var(--line)}
-.muted{color:var(--muted)}
-.photo{width:120px;height:120px;object-fit:cover;border-radius:var(--r);margin-bottom:1rem}
-.tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:.5rem 0;list-style:none}
-.tags li{border:var(--bw) solid var(--line);border-radius:var(--r);padding:.2rem .7rem;font-size:.9rem}
-.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
-.item{background:var(--card);border:var(--bw) solid var(--line);border-radius:var(--r);padding:1.25rem}
-.timeline>article{border-left:3px solid var(--accent);padding:0 0 1.25rem 1.25rem}
-iframe{width:100%;aspect-ratio:16/10;border:var(--bw) solid var(--line)}
-.empty{border:2px dashed var(--line);padding:1.25rem;text-align:center;color:var(--muted);font-size:.9rem}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sopanha Chin | Applied Business Analytics & Digital Banking</title>
+  <meta name="description" content="Portfolio of Sopanha Chin — Master of Applied Business Analytics candidate at Flinders University, Digital Banking & Product Leader, and ACS Tech Ambassador." />
+  <style>
+    /* =========================================
+       1. THEME DEFINITIONS (WCAG AA Contrast)
+       ========================================= */
+    :root, [data-theme="light"] {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --accent: #0f172a;
+      --accent-text: #ffffff;
+      --tag-bg: #e2e8f0;
+      --tag-text: #0f172a;
+      --link: #0369a1;
+      --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+      --font-heading: "Georgia", "Times New Roman", serif;
+      --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
 
-/* Bento layout: each section becomes a card on a 6-column grid */
-@media(min-width:800px){
- [data-layout=bento] main{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
- [data-layout=bento] section{grid-column:span 6}
- [data-layout=bento] #about{grid-column:span 4}
- [data-layout=bento] #skills{grid-column:span 2}
- [data-layout=bento] #education,[data-layout=bento] #credentials{grid-column:span 3}
-}
-[data-layout=bento] section{background:var(--card);border:var(--bw) solid var(--line);border-radius:calc(var(--r)*2);padding:1.5rem}
-[data-layout=bento] main{padding-top:1rem}
-[data-layout=bento] section+section{margin-top:1rem}
-@media(min-width:800px){[data-layout=bento] section+section{margin-top:0}}
-[data-layout=bento] #education .grid,[data-layout=bento] #credentials .grid{grid-template-columns:1fr}
-footer{color:var(--muted);padding-block:2rem}
-</style>
+    [data-theme="dark"] {
+      --bg: #0b0f19;
+      --surface: #131b2e;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #26324d;
+      --accent: #38bdf8;
+      --accent-text: #0b0f19;
+      --tag-bg: #1e293b;
+      --tag-text: #e2e8f0;
+      --link: #38bdf8;
+      --shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+      --font-heading: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    [data-theme="monochrome"] {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --text: #000000;
+      --muted: #333333;
+      --border: #000000;
+      --accent: #000000;
+      --accent-text: #ffffff;
+      --tag-bg: #ffffff;
+      --tag-text: #000000;
+      --link: #000000;
+      --shadow: none;
+      --font-heading: "Georgia", "Times New Roman", serif;
+      --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* =========================================
+       2. BASE STYLES & ACCESSIBILITY
+       ========================================= */
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -48px;
+      left: 16px;
+      background: var(--accent);
+      color: var(--accent-text);
+      padding: 8px 14px;
+      z-index: 1000;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .skip-link:focus { top: 12px; }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    a:hover, a:focus-visible, button:focus-visible, select:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* =========================================
+       3. HEADER & CONTROLS
+       ========================================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    nav a {
+      color: var(--text);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.875rem;
+    }
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      padding: 5px 8px;
+      font-size: 0.875rem;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* =========================================
+       4. LAYOUT CONTAINER & CARDS
+       ========================================= */
+    main {
+      max-width: 1120px;
+      margin: 28px auto 60px;
+      padding: 0 20px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      box-shadow: var(--shadow);
+      padding: 24px;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-heading);
+      margin-top: 0;
+      line-height: 1.25;
+      color: var(--text);
+    }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 10px; }
+    h2 { font-size: 1.5rem; margin-bottom: 16px; }
+    h3 { font-size: 1.15rem; margin-bottom: 6px; }
+
+    .subtitle {
+      font-weight: 700;
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 14px;
+    }
+
+    /* BENTO LAYOUT */
+    [data-layout="bento"] main {
+      grid-template-columns: 1.6fr 1fr;
+    }
+    [data-layout="bento"] .span-full {
+      grid-column: 1 / -1;
+    }
+    [data-layout="bento"] .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    /* CLASSIC EXECUTIVE LAYOUT */
+    [data-layout="classic"] main {
+      grid-template-columns: 1fr;
+      max-width: 860px;
+    }
+    [data-layout="classic"] .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    /* =========================================
+       5. TAGS, LISTS & PROJECT ITEMS
+       ========================================= */
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+
+    .project-card {
+      border: 1.5px solid var(--border);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+    }
+    .project-embed {
+      border: 1.5px dashed var(--border);
+      padding: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .timeline-item {
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+    }
+    .timeline-item:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+    ul.clean-list {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    ul.clean-list li {
+      margin-bottom: 6px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+      padding: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* =========================================
+       6. MOBILE RESPONSIVE
+       ========================================= */
+    @media (max-width: 780px) {
+      [data-layout="bento"] main {
+        grid-template-columns: 1fr;
+      }
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="bar">
- <nav aria-label="Main">
-  <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
- </nav>
- <div class="controls">
-  <label>Theme <select id="theme" aria-label="Visual theme"><option value="light">Minimalist light</option><option value="dark">Modern dark</option><option value="mono">Tailored monochrome</option></select></label>
-  <label>Layout <select id="layout" aria-label="Page layout"><option value="classic">Classic executive</option><option value="bento">Bento grid</option></select></label>
- </div>
-</div></header>
-<main id="main" tabindex="-1"></main>
-<footer id="footer"></footer>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<script>
-/* =====================================================
-   EDIT YOUR CONTENT HERE. You don't need to touch anything else.
-   Keep the quotes and the commas between items.
-   ===================================================== */
-const DATA = {
-  name: "Sopanha Chin",
-  location: "Adelaide, South Australia",
-  headline: "Master of Applied Business Analytics Candidate | Digital Banking & Product Leader | Power BI & Data Analytics",
-  photo: "",   // e.g. "photo.jpg" (upload the file next to index.html)
-  focus: "I’m studying the Master of Applied Business Analytics at Flinders University (City Campus, 2026–2028) with a 25% Go Beyond Excellence Scholarship and a 6.66 GPA, and I serve as an ACS Tech Ambassador.",
-  goal: "I’m working towards Business Analyst, Data Analyst or Head of Data Analytics roles.",
+  <header>
+    <div class="header-inner">
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="controls" aria-label="Display preferences">
+        <div class="control-group">
+          <label for="theme-select">Theme</label>
+          <select id="theme-select" aria-label="Select colour theme">
+            <option value="monochrome">Tailored monochrome</option>
+            <option value="light">Minimalist light</option>
+            <option value="dark">Modern dark</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="layout-select">Layout</label>
+          <select id="layout-select" aria-label="Select page layout">
+            <option value="bento">Bento grid</option>
+            <option value="classic">Classic executive</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
 
-  // Leave "" until you have the real address
-  links: { email: "", linkedin: "", github: "", website: "https://sopanhachin.com" },
+  <main id="main-content">
+    <section id="about" class="card" aria-labelledby="profile-name">
+      <h1 id="profile-name"></h1>
+      <p class="subtitle" id="profile-headline"></p>
+      <p class="meta" id="profile-location"></p>
+      <div id="profile-bio"></div>
+    </section>
 
-  skills: ["Power BI (DAX modelling)", "Excel (Power Query, Pivot Tables, 3D Maps)", "SQL", "Python", "R", "Tableau Public", "Orange Data Mining"],
+    <section class="card" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical skills</h2>
+      <div id="skills-list" class="skills-wrap"></div>
+    </section>
 
-  // embed: a Power BI "Publish to web" URL.  link: a report, repo or write-up.
-  projects: [
-    { title: "Enterprise Change Management & Digital Adoption Analytics Platform",
-      text: "End-to-end Power BI project tracking enterprise adoption KPIs.", embed: "", link: "" },
-    { title: "South Australia Commercial Lending & Turnaround Analytics Portal",
-      text: "Power BI portal analysing lending pipelines and turnaround efficiency.", embed: "", link: "" },
-    { title: "Harvard Business School Balanced Scorecard Strategy Simulation",
-      text: "Team 21 / PNHA. Our Economy Delta strategy achieved 100% BSC Fit and a $115.16 exit share value.", embed: "", link: "" },
-    { title: "Flinders Factory of the Future AMAI Toolkit",
-      text: "Strategic growth, investment and sustainability roadmap using McKinsey’s Three Horizons model.", embed: "", link: "" }
-  ],
+    <section id="projects" class="card span-full" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Analytics & strategy projects</h2>
+      <div id="projects-list" class="projects-grid"></div>
+    </section>
 
-  experience: [
-    { role: "Tech Ambassador", org: "Australian Computer Society (ACS), Adelaide", dates: "2026–Present",
-      points: ["Presenting to high school students on technology and business analytics careers."] },
-    { role: "Assistant Manager, Digital & Transactional Product Management", org: "Heng Feng (Cambodia) Bank Plc.", dates: "Until May 2026",
-      points: ["Nearly 5 years of banking experience.",
-        "Led the Alipay+ integration, launched March 2026.",
-        "Led Bakong/KHQR and Local NCS fund transfers, a Trust Regulator-approved Escrow Service, Visa Direct, UPI Money Express, SWIFT, and Internet and Mobile Banking UX/UI."] },
-    { role: "Product Development & Partnership Onboarding", org: "Maybank Cambodia", dates: "",
-      points: ["Managed Business Deposit Products, Loan Products, Payroll Services, Trade Finance and Invoice Financing.",
-        "Worked on KHQR merchant acquisition, WORK+ Payroll Service on the mobile app, and CASA straight-through processing with E-KYC."] }
-  ],
+    <section id="experience" class="card span-full" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <div id="experience-list"></div>
+    </section>
 
-  education: [
-    { title: "Master of Applied Business Analytics", org: "Flinders University, Adelaide", dates: "2026–2028", result: "6.66 GPA (first 13.5 units)" },
-    { title: "Dual Master’s in Entrepreneurship & Project Management", org: "Université Lumière Lyon 2 & Royal University of Law and Economics", dates: "2024", result: "Ranked 1st of 42 (17.285/20 overall, 19/20 thesis)" },
-    { title: "Bachelor of International Economics", org: "Royal University of Phnom Penh, IFL", dates: "2022", result: "3.09/4.0 GPA" }
-  ],
+    <section id="education" class="card" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <div id="education-list"></div>
+    </section>
 
-  credentials: ["Flinders University Career Advantage Micro-credential (2026)", "ACS Blockchain Fundamentals Seminar (2026)", "2026 CS Club x FUCS Hackathon participant"]
-};
+    <section class="card" aria-labelledby="leadership-heading">
+      <h2 id="leadership-heading">Certifications & leadership</h2>
+      <ul id="leadership-list" class="clean-list"></ul>
+    </section>
 
-/* ============ Layout code: no edits needed below ============ */
-const $ = id => document.getElementById(id);
-const each = (list, fn) => list.map(fn).join("");
-const tags = list => `<ul class="tags">${each(list, t => `<li>${t}</li>`)}</ul>`;
-const section = (id, title, body) => `<section id="${id}" aria-labelledby="${id}-h"><h2 id="${id}-h">${title}</h2>${body}</section>`;
-const L = DATA.links;
-const contacts = [["Email", L.email && "mailto:" + L.email], ["LinkedIn", L.linkedin], ["GitHub", L.github], ["Website", L.website]];
+    <section id="contact" class="card span-full" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact & links</h2>
+      <p id="contact-note"></p>
+      <div id="contact-links" class="contact-links"></div>
+    </section>
+  </main>
 
-$("main").innerHTML = `
-<section id="about">
- ${DATA.photo ? `<img class="photo" src="${DATA.photo}" alt="Portrait of ${DATA.name}">` : ""}
- <h1>${DATA.name}</h1>
- <p><strong>${DATA.headline}</strong></p>
- <p class="muted">${DATA.location}</p>
- <p>${DATA.focus}</p><p>${DATA.goal}</p>
-</section>`
-+ section("skills", "Technical skills", tags(DATA.skills))
-+ section("projects", "Analytics projects", `<div class="grid">${each(DATA.projects, p => `
- <article class="item"><h3>${p.title}</h3><p>${p.text}</p>
- ${p.embed ? `<iframe src="${p.embed}" title="${p.title} dashboard" loading="lazy" allowfullscreen></iframe>` : `<div class="empty">Live dashboard coming soon</div>`}
- ${p.link ? `<p><a href="${p.link}">View ${p.title}</a></p>` : ""}</article>`)}</div>`)
-+ section("experience", "Experience", `<div class="timeline">${each(DATA.experience, e => `
- <article><h3>${e.role}</h3><p class="muted">${e.org}${e.dates ? ", " + e.dates : ""}</p><ul>${each(e.points, x => `<li>${x}</li>`)}</ul></article>`)}</div>`)
-+ section("education", "Education", `<div class="grid">${each(DATA.education, e => `
- <article><h3>${e.title}</h3><p class="muted">${e.org}, ${e.dates}</p><p>${e.result}</p></article>`)}</div>`)
-+ section("credentials", "Certifications and leadership", `<ul>${each(DATA.credentials, c => `<li>${c}</li>`)}</ul>`)
-+ section("contact", "Contact", tags(contacts.map(([n, u]) => u ? `<a href="${u}">${n}</a>` : `${n}: coming soon`)));
+  <footer id="footer-text"></footer>
 
-$("footer").textContent = `© ${new Date().getFullYear()} ${DATA.name}`;
+  <script>
+    /* =========================================================================
+       EDIT ALL OF YOUR PORTFOLIO CONTENT RIGHT HERE (INSIDE THE DATA OBJECT)
+       Only change the text inside quotation marks " ". Do not remove commas ,
+       ========================================================================= */
+    const DATA = {
+      name: "Sopanha Chin",
+      headline: "Master of Applied Business Analytics Candidate | Digital Banking & Product Leader | Power BI & Data Analytics",
+      location: "Adelaide, South Australia",
+      bio: [
+        "I am studying the Master of Applied Business Analytics at Flinders University (City Campus, 2026–2028) supported by a 25% Go Beyond Excellence Scholarship, currently maintaining a 6.66 GPA across my first 13.5 units. I also serve as an ACS Tech Ambassador.",
+        "With nearly five years of commercial and digital banking product experience across Cambodia, I focus on bridging business strategy, payment ecosystems, and data analytics—working toward Business Analyst, Data Analyst, and Head of Data Analytics roles."
+      ],
+      skills: [
+        "Power BI (DAX modeling)",
+        "Excel (Power Query, Pivot Tables, 3D Maps)",
+        "SQL",
+        "Python",
+        "R",
+        "Tableau Public",
+        "Orange Data Mining",
+        "Digital Banking & Payments",
+        "Product Management"
+      ],
+      projects: [
+        {
+          title: "Enterprise Change Management & Digital Adoption Analytics Platform",
+          summary: "End-to-end Power BI project tracking enterprise adoption KPIs, stakeholder readiness, and rollout velocity.",
+          linkLabel: "Power BI dashboard placeholder (add link in DATA)",
+          url: ""
+        },
+        {
+          title: "South Australia Commercial Lending & Turnaround Analytics Portal",
+          summary: "Power BI portal analysing lending pipelines, approval bottlenecks, and turnaround efficiency metrics.",
+          linkLabel: "Power BI dashboard placeholder (add link in DATA)",
+          url: ""
+        },
+        {
+          title: "Harvard Business School Balanced Scorecard Strategy Simulation",
+          summary: "Team 21 / PNHA. Executed an Economy Delta (Low Lifetime Cost) strategy achieving 100% BSC Fit and a $115.16 exit share value.",
+          linkLabel: "Simulation summary",
+          url: ""
+        },
+        {
+          title: "Flinders Factory of the Future AMAI Toolkit",
+          summary: "Strategic growth, investment, and sustainability roadmap built using McKinsey’s Three Horizons model.",
+          linkLabel: "Project overview",
+          url: ""
+        }
+      ],
+      /* Note: Excludes casual and part-time hospitality roles per preference */
+      experience: [
+        {
+          role: "Tech Ambassador",
+          company: "Australian Computer Society (ACS) — Adelaide, SA",
+          period: "2026 – Present",
+          highlights: [
+            "Present to high school students across South Australia to encourage interest in technology, digital innovation, and business analytics careers."
+          ]
+        },
+        {
+          role: "Assistant Manager, Digital & Transactional Product Management",
+          company: "Heng Feng (Cambodia) Bank Plc.",
+          period: "Until May 2026 (Nearly 5 years in banking)",
+          highlights: [
+            "Delivered Alipay+ integration (launched March 2026), Bakong/KHQR, and Local NCS (National Clearing Service) fund transfers.",
+            "Prepared Trust Regulator-approved Escrow Service documentation and product governance frameworks.",
+            "Led product initiatives across Visa Direct, UPI Money Express, SWIFT, Internet Banking, and Mobile Banking UX/UI."
+          ]
+        },
+        {
+          role: "Product Development & Partnership Onboarding",
+          company: "Maybank Cambodia",
+          period: "Prior Experience",
+          highlights: [
+            "Managed Business Deposit Products, Loan Products, Payroll Services, Trade Finance, and Invoice Financing products.",
+            "Supported KHQR merchant acquisition, WORK+ Payroll Service on Mobile App, and CASA STP with E-KYC."
+          ]
+        }
+      ],
+      education: [
+        {
+          degree: "Master of Applied Business Analytics",
+          school: "Flinders University — City Campus, Adelaide",
+          period: "2026 – 2028 | 6.66 GPA (first 13.5 units) | 25% Go Beyond Excellence Scholarship"
+        },
+        {
+          degree: "Dual Master's in Entrepreneurship & Project Management",
+          school: "Université Lumière Lyon 2 & Royal University of Law and Economics (RULE)",
+          period: "2024 | Ranked 1st out of 42 (17.285/20 overall, 19/20 thesis)"
+        },
+        {
+          degree: "Bachelor of International Economics",
+          school: "Institute of Foreign Languages (IFL), Royal University of Phnom Penh (RUPP)",
+          period: "2022 | 3.09/4.0 GPA"
+        }
+      ],
+      leadership: [
+        "Flinders University Career Advantage Micro-credential (2026)",
+        "ACS Blockchain Fundamentals Seminar — Australian Computer Society (2026)",
+        "2026 CS Club x FUCS Hackathon participant — University of Adelaide",
+        "Candidate, Postgraduate Students Officer — Flinders University (2026)"
+      ],
+      contactNote: "Open to Business Analyst, Data Analyst, and Digital Product opportunities in Adelaide and across Australia.",
+      links: [
+        { label: "LinkedIn", url: "https://www.linkedin.com/in/sopanha-chin-4b2614352" },
+        { label: "GitHub", url: "https://github.com/Panhachin" },
+        { label: "Portfolio (sopanhachin.com)", url: "https://sopanhachin.com" }
+      ],
+      footer: "© 2026 Sopanha Chin • Hosted free on GitHub Pages"
+    };
 
-/* Theme and layout switcher, remembered in this browser */
-for (const key of ["theme", "layout"]) {
-  const box = $(key);
-  let saved;
-  try { saved = localStorage.getItem(key); } catch (e) {}
-  if ([...box.options].some(o => o.value === saved)) box.value = saved;
-  const apply = () => document.documentElement.dataset[key] = box.value;
-  apply();
-  box.addEventListener("change", () => { apply(); try { localStorage.setItem(key, box.value); } catch (e) {} });
-}
-</script>
+    /* =========================================================================
+       RENDERING & THEME/LAYOUT SWITCHER (No need to edit below this line)
+       ========================================================================= */
+    function renderPortfolio() {
+      document.getElementById("profile-name").textContent = DATA.name;
+      document.getElementById("profile-headline").textContent = DATA.headline;
+      document.getElementById("profile-location").textContent = DATA.location;
+
+      const bioEl = document.getElementById("profile-bio");
+      bioEl.innerHTML = DATA.bio.map(p => `<p>${p}</p>`).join("");
+
+      const skillsEl = document.getElementById("skills-list");
+      skillsEl.innerHTML = DATA.skills.map(s => `<span class="tag">${s}</span>`).join("");
+
+      const projectsEl = document.getElementById("projects-list");
+      projectsEl.innerHTML = DATA.projects.map(p => `
+        <article class="project-card">
+          <div>
+            <h3>${p.title}</h3>
+            <p>${p.summary}</p>
+          </div>
+          <div class="project-embed">
+            ${p.url
+              ? `<a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.linkLabel}</a>`
+              : `<span>${p.linkLabel}</span>`}
+          </div>
+        </article>
+      `).join("");
+
+      const expEl = document.getElementById("experience-list");
+      expEl.innerHTML = DATA.experience.map(e => `
+        <div class="timeline-item">
+          <h3>${e.role}</h3>
+          <p class="meta"><strong>${e.company}</strong> • ${e.period}</p>
+          <ul class="clean-list">
+            ${e.highlights.map(h => `<li>${h}</li>`).join("")}
+          </ul>
+        </div>
+      `).join("");
+
+      const eduEl = document.getElementById("education-list");
+      eduEl.innerHTML = DATA.education.map(ed => `
+        <div class="timeline-item">
+          <h3>${ed.degree}</h3>
+          <p class="meta"><strong>${ed.school}</strong></p>
+          <p style="margin:0; font-size:0.92rem;">${ed.period}</p>
+        </div>
+      `).join("");
+
+      const leadEl = document.getElementById("leadership-list");
+      leadEl.innerHTML = DATA.leadership.map(l => `<li>${l}</li>`).join("");
+
+      document.getElementById("contact-note").textContent = DATA.contactNote;
+      const linksEl = document.getElementById("contact-links");
+      linksEl.innerHTML = DATA.links.map(l =>
+        `<a href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label}</a>`
+      ).join("");
+
+      document.getElementById("footer-text").textContent = DATA.footer;
+    }
+
+    // Theme & Layout persistence via localStorage
+    const html = document.documentElement;
+    const themeSelect = document.getElementById("theme-select");
+    const layoutSelect = document.getElementById("layout-select");
+
+    const savedTheme = localStorage.getItem("portfolio-theme") || "monochrome";
+    const savedLayout = localStorage.getItem("portfolio-layout") || "bento";
+
+    html.setAttribute("data-theme", savedTheme);
+    html.setAttribute("data-layout", savedLayout);
+    themeSelect.value = savedTheme;
+    layoutSelect.value = savedLayout;
+
+    themeSelect.addEventListener("change", (e) => {
+      html.setAttribute("data-theme", e.target.value);
+      localStorage.setItem("portfolio-theme", e.target.value);
+    });
+
+    layoutSelect.addEventListener("change", (e) => {
+      html.setAttribute("data-layout", e.target.value);
+      localStorage.setItem("portfolio-layout", e.target.value);
+    });
+
+    renderPortfolio();
+  </script>
 </body>
 </html>
